@@ -1,0 +1,20 @@
+{
+  "name": "django_simple_captcha",
+  "package": "django-simple-captcha",
+  "version": "1.0.0",
+  "title": "مكتبة django_simple_captcha — مكتبة captcha للغة APL للغة APL",
+  "description": "مكتبة captcha للغة APL. كلمات عربية للغة APL تلف حزمة captcha.",
+  "entry": "django_simple_captcha_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-simple-captcha"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_simple_captcha"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_simple_captcha"
+}
