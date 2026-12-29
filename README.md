@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة django_simple_captcha للغة APL
 
 مكتبة captcha للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `captcha`.
